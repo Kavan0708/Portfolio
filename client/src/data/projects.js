@@ -18,8 +18,24 @@ export const projects = [
     github:
       "https://github.com/Kavan0708/CivicFix-Smart-Public-Problem-Reporting-System",
 
-      liveDemo: 'https://smart-hospital-management-system-coral.vercel.app/',
-      github: 'https://github.com/Kavan0708/Smart-Hospital-Management-System',
-
   },
+    {
+    number: "02", // Tamara file ma je number hoy te rehva dejo
+    category: "Full-Stack · AI",
+    accent: "blue",
+    name: "Smart Hospital Management System (SHMS)",
+    description:
+      "Full-stack hospital management platform with React frontend, PHP REST API, MySQL database, and Python AI services for chatbot and disease prediction.",
+    tags: [
+      "React",
+      "PHP",
+      "MySQL",
+      "Python",
+      "Flask",
+      "HTML/CSS/JS",
+    ],
+    github: "https://github.com/Kavan0708/Smart-Hospital-Management-System",
+    liveDemo: "https://smart-hospital-management-system-coral.vercel.app/",
+  },
+
 ];
