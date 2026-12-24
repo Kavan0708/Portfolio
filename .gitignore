@@ -1,0 +1,14 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+server/.env
+.env
+.DS_Store
+npm-debug.log*
+git init
+git add .
+git commit -m "Initial commit: Kavan Developer Portfolio"
+git branch -M main
+git remote add origin https://github.com/Kavan0708/kavan-portfolio.git
+git push -u origin main
