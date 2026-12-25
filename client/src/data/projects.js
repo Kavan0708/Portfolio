@@ -14,13 +14,13 @@ export const projects = [
       "Google Gemini API",
       "HTML/CSS/JS",
     ],
-    liveDemo: "https://civic-fix-smart-public-problem-reporting-system-ef8rs47ks.vercel.app",
+    liveDemo:
+      "https://civic-fix-smart-public-problem-reporting-system-ef8rs47ks.vercel.app",
     github:
       "https://github.com/Kavan0708/CivicFix-Smart-Public-Problem-Reporting-System",
-
   },
-    {
-    number: "02", // Tamara file ma je number hoy te rehva dejo
+  {
+    number: "02",
     category: "Full-Stack · AI",
     accent: "blue",
     name: "Smart Hospital Management System (SHMS)",
@@ -34,8 +34,25 @@ export const projects = [
       "Flask",
       "HTML/CSS/JS",
     ],
-    github: "https://github.com/Kavan0708/Smart-Hospital-Management-System",
     liveDemo: "https://smart-hospital-management-system-coral.vercel.app/",
+    github: "https://github.com/Kavan0708/Smart-Hospital-Management-System",
   },
-
+  {
+    number: "03",
+    category: "Full-Stack · AI",
+    accent: "purple",
+    name: "SmartStudy – AI Student Productivity Assistant",
+    description:
+      "Full-stack student productivity web application that helps manage subjects, tasks, attendance, exams, and study sessions with an integrated AI assistant.",
+    tags: [
+      "Python",
+      "Flask",
+      "SQLite",
+      "Google Gemini API",
+      "HTML/CSS/JS",
+    ],
+    liveDemo: "https://smartstudy-ai-student-productivity.onrender.com/",
+    github:
+      "https://github.com/Kavan0708/SmartStudy-AI-Student-Productivity-Assistant",
+  },
 ];
