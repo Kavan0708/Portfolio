@@ -71,7 +71,7 @@ export const projects = [
       "MySQL",
       "Google Gemini API",
     ],
-    liveDemo: "https://YOUR-SKILLBRIDGE-VERCEL-LINK.vercel.app",
+    liveDemo: "https://skill-bridge-complete-ai-career-pla.vercel.app",
     github:
       "https://github.com/Kavan0708/SkillBridge-Complete-AI-Career-Platform",
   },
