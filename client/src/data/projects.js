@@ -55,4 +55,24 @@ export const projects = [
     github:
       "https://github.com/Kavan0708/SmartStudy-AI-Student-Productivity-Assistant",
   },
+  {
+    number: "04",
+    category: "Full-Stack · AI",
+    accent: "purple",
+    name: "SkillBridge – AI Career Platform",
+    description:
+      "Full-stack AI career platform featuring role-based JWT authentication, internship tracking, and a Gemini-powered Resume Analyzer, Skill Roadmap generator, and Mock Interview studio.",
+    tags: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Python",
+      "Flask",
+      "MySQL",
+      "Google Gemini API",
+    ],
+    liveDemo: "https://YOUR-SKILLBRIDGE-VERCEL-LINK.vercel.app",
+    github:
+      "https://github.com/Kavan0708/SkillBridge-Complete-AI-Career-Platform",
+  },
 ];
